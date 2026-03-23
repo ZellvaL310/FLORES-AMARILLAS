@@ -35,12 +35,6 @@ h1 {
   text-align: center;
 }
 
-.flor-titulo {
-  width: 40px;
-  vertical-align: middle;
-  margin: 0 10px;
-}
-
 button {
   padding: 12px 25px;
   font-size: 18px;
@@ -69,7 +63,7 @@ button:hover {
   100% { transform: translateY(110vh) translateX(-60px) rotate(360deg); }
 }
 
-/* PARTÍCULAS PRO */
+/* PARTÍCULAS */
 .particula {
   position: absolute;
   width: 8px;
@@ -84,4 +78,22 @@ button:hover {
 @keyframes flotar {
   from { transform: translateY(100vh); }
   to { transform: translateY(-10vh); }
+}
+
+/* TEXTO */
+#mensaje {
+  margin-top: 20px;
+  font-size: 1.5em;
+  color: #7a5c00;
+}
+
+/* IMÁGENES FINALES */
+.imagen-final {
+  width: 120px;
+  margin: 10px;
+  border-radius: 20px;
+
+  opacity: 0;
+  transform: scale(0.5);
+  transition: all 1s ease;
 }
