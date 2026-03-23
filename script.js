@@ -5,7 +5,7 @@ const flores = [
   "img/flor4.png"
 ];
 
-const texto = "Te amo Kari siempre trataré de darte tus flores amarillas y... 💛 Todas estas flores que caen son para ti 🌻";
+const texto = "Te amo Kari siempre trataré de darte tus flores amarillas y..💛Todas estas flores que caen son para ti🌻";
 
 function empezar() {
   document.getElementById("inicio").style.opacity = "0";
@@ -23,21 +23,26 @@ function empezar() {
     lanzarFlores();
     lanzarParticulas();
 
+    // 🔥 mostrar imágenes después
+    setTimeout(() => {
+      document.querySelectorAll(".imagen-final").forEach(img => {
+        img.style.opacity = "1";
+        img.style.transform = "scale(1)";
+      });
+    }, 2000);
+
   }, 1000);
 }
 
 function escribirTexto() {
   let i = 0;
-  let speed = 50;
-
   function escribir() {
     if (i < texto.length) {
       document.getElementById("mensaje").innerHTML += texto.charAt(i);
       i++;
-      setTimeout(escribir, speed);
+      setTimeout(escribir, 50);
     }
   }
-
   escribir();
 }
 
